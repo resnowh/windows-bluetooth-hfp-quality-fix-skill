@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows Bluetooth HFP Quality Fix"
+  short_description: "Diagnose and disable Bluetooth hands-free audio mode"
+  default_prompt: "Use $windows-bluetooth-hfp-quality-fix to stop a Bluetooth headset from switching to low-quality hands-free audio on Windows."
