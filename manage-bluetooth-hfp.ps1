@@ -1,3 +1,22 @@
+<#
+.SYNOPSIS
+Inspect, disable, or restore a Bluetooth headset's Windows Hands-Free profile.
+
+.DESCRIPTION
+Targets only the Bluetooth Hands-Free Audio Gateway (service UUID 0000111E)
+whose friendly name matches HeadsetName. Disabling this profile prevents games
+and voice applications from switching Bluetooth playback from high-quality
+stereo to low-quality bidirectional HFP audio.
+
+.EXAMPLE
+.\manage-bluetooth-hfp.ps1 -HeadsetName 'WH-1000XM6' -Action Status
+
+.EXAMPLE
+.\manage-bluetooth-hfp.ps1 -HeadsetName 'WH-1000XM6' -Action Disable -WhatIf
+
+.EXAMPLE
+.\manage-bluetooth-hfp.ps1 -HeadsetName 'WH-1000XM6' -Action Enable
+#>
 [CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'High')]
 param(
     [Parameter(Mandatory = $true)]
